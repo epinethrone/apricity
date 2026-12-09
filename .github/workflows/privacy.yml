@@ -1,0 +1,16 @@
+name: privacy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  privacy:
+    uses: epinethrone/privacy-check/.github/workflows/privacy.yml@main
+    permissions:
+      contents: read
+    secrets: inherit
